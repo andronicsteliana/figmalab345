@@ -1,0 +1,499 @@
+nav {/* bara de navigare */
+    display: flex;/* flexbox pentru aliniere */
+    flex-direction: row;/* elementele pe orizontală */
+    justify-content: space-between;/* spațiere între elemente */
+    align-items: center;
+}
+nav a {/* link-uri din nav */
+    color: #242323;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.links {/* container pentru link-urile din nav */
+    display: flex;
+    flex-direction: row;
+    gap: 65px;
+    align-items: center;
+}
+nav button {/* buton din nav */
+    background-color: #000;
+    border-radius: 7px;
+    color: white;
+    padding: 12px 22px;
+    cursor: pointer;
+}
+h1 {/* text titlu */
+    font-size: 96px;
+    font-weight: bold;
+}
+.description {/* text sub titlu */
+    font-size: 32px;
+    color: #191818;
+}
+.presentation-section button {/* buton din secțiunea de prezentare */
+    background-color: #000;
+    color: white;
+    font-size: 30px;
+    padding: 18px 40px;
+    border-radius: 10px; /* colțuri rotunjite */
+    cursor: pointer;
+}
+.presentation-container {/* container pentru secțiunea de prezentare */
+    background-color: #F4F6F5;
+    border-radius: 60px;
+    padding: 80px 10px;
+    display: flex;
+    flex-direction: row;/* elementele pe orizontală */
+    justify-content: space-between;
+    align-items: center;
+}
+.container {/* container principal */
+    margin: 40px 100px;
+}
+
+
+
+/* Brands Section */
+.brands-section {/* Secțiunea cu branduri */
+    background-color: #EBD96B;
+    width: 100%;/* lățimea completă */
+    height: 186px;/* înălțimea fixă */
+    display: flex;
+    justify-content: center;/* centrare orizontală */
+    align-items: center;/* centrare verticală */
+    margin-top: 40px;/* spațiu deasupra */
+    padding: 20px 0px ;/* spațiu sus-jos */
+}
+.brands-container {/* container pentru logo-uri */
+    display: flex;
+    justify-content: space-around;/* spațiere egală între logo-uri */
+    align-items: center;/* aliniere verticală */
+    flex-wrap: nowrap; /* sau wrap să se rupă pe rânduri */
+    width: 100%;/* lățimea completă a secțiunii */
+    max-width: 1200px;/* lățimea maximă pentru conținut */
+    gap: 30px;/* spațiu între logo-uri */
+}
+.hm {
+    width: 118.26px;
+    height: 69.51px;
+    opacity: 1;
+    mix-blend-mode: multiply;
+}
+.obey {
+    width: 150px;
+    height: 52.67px;
+    opacity: 1;
+    mix-blend-mode: multiply;
+}
+.shopify {
+    width: 176px;
+    height: 61.80px;
+    opacity: 1;
+    mix-blend-mode: multiply;/* pentru a se integra cu fundalul */
+}
+.lacoste {
+    width: 215px;
+    height: 69.96px;
+    opacity: 1;
+    mix-blend-mode: multiply;
+}
+.levis {
+    width: 127px;
+    height: 70.68px;
+    opacity: 1;
+    mix-blend-mode: multiply;
+}
+.amazon {
+    width: 166px;
+    height: 63px;
+    opacity: 1;
+    mix-blend-mode: multiply;/* pentru a se integra cu fundalul */
+}
+
+
+
+
+
+
+
+
+/* Gallery Panelsection */
+.explore-now { /* stil pentru "Explore Now!" */
+  text-align-last: new-line; /* pentru a fi pe un rând separat */
+  font-size: 16px;
+  font-weight: 500;
+  color: #888; 
+  text-decoration: none;
+  align-items: end;/* aliniere la dreapta */
+}
+
+
+.gallery-panel {/* container principal */
+  width: 100%;/* lățimea completă */
+  max-width: 1200px;
+  margin: 40px auto;/* centrare orizontală și spațiu sus-jos */
+  align-items: center;/* centrare verticală */
+  padding: auto;/* spațiu interior */
+}
+.gallery-panel h1 {/* titlu secțiune */
+  font-size: 48px;/* titlu mare */
+  font-weight: bold;/* text îngroșat */
+  margin-bottom: 40px;/* spațiu sub titlu */
+  color: #000;/* culoare neagră */
+}
+
+.columns1 {/* container pentru coloane */
+  display: flex;/* folosește flexbox pentru aranjare */
+  gap: 20px;
+  justify-content: center;/*centrare orizontală */
+  flex-wrap: wrap; /* opțional, să sară pe rânduri dacă nu încape */
+  max-width: 1200px;/* lățimea maximă a containerului */
+  /*margin: 0 auto;/* centrare orizontală */
+}
+
+.column1 {/* fiecare coloană */
+  flex: 1 1 30%;/* trei coloane, fiecare ocupă aproximativ 30% */
+  max-width: 490px;/* lățimea maximă a fiecărei coloane */
+  display: flex;/* folosește flexbox pentru conținut */
+  flex-direction: column;/* elementele pe verticală */
+  align-items: flex-start;/* aliniere la stânga */
+  margin-bottom: 10px;/* spațiu jos */
+}
+
+
+.image-box {/* container pentru imagine */
+ width: 100%;/* lățimea completă a coloanei */
+overflow: hidden;/* ascunde orice depășește containerul */
+}
+
+.caption-row {/* un rând pentru text și săgeată */
+  display: flex;
+  align-items: center;/* aliniere verticală */
+ /* justify-content: space-between; /* sau folosește margin-left: auto pe săgeată */
+  margin-top: 16px;/* spațiu deasupra */
+  width: 100%;/* lățimea completă a coloanei */
+  gap: 0px;/* spațiu între text și săgeată */
+}
+
+.caption {/* textul descriptiv sub imagine */
+  font-size: 24px;/* text mai mare */
+  color: #111;/* culoare închisă */
+  margin: 0;/* elimină marginile implicite */
+}
+
+.new-arrivals {/* titlu secțiune */
+  position: relative; /* sau deloc */
+  font-size: 32px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 20px; /* spațiu între titlu și coloane */
+  width: 404px;
+  height: 41px;
+  /*opacity: 1;*/
+}
+.arrow-img {/* stil pentru săgeată */
+  width: 32px;     /* sau dimensiunea dorită */
+  height: 24px;
+  margin-left: auto; /* o împinge în dreapta */
+  cursor: pointer;   /* cursor pointer la hover */
+  transition: opacity 0.3s ease;/* tranziție lină pentru efectul de hover */
+}
+.arrow-img:hover {
+  opacity: 0.7; /* efect vizual la hover */
+}
+
+
+
+
+
+/* Promo Section */
+.promo-section {/* Secțiunea promoțională */
+    margin-top: 0; 
+    padding-top: 10px; /* Ajustează padding-ul superior */
+    padding-bottom: 20px; /* Ajustează padding-ul inferior */
+    width: 100%;
+    height: 760px;/* lățimea completă a viewport-ului */
+    background-color: #EBD96B;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;/* spațiu între text și formular */
+    box-sizing: border-box;/* include padding în dimensiuni */
+}
+
+.promo-text {/* container pentru text */
+  text-align: center;
+  max-width: 1200px;
+  width: 100%;/* lățimea completă a secțiunii */
+  color: #fff;
+}
+
+.promo-text h2 {/* titlu mare */
+  font-family: 'Poppins', sans-serif;
+  font-weight: 900;
+  font-style: normal; /* Black e greșit pentru font-style */
+  font-size: 55px;
+  line-height: 70px;
+  letter-spacing: 0.03em; /* 3% */
+  margin: 0 0 20px 0;/* spațiu jos */
+}
+
+.promo-text p {/* text descriptiv */
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 32px;
+  line-height: 35px;
+  letter-spacing: 0.03em;
+  margin: 0;/* elimină marginile implicite */
+}
+
+.email-form {/* formularul de email */
+  background-color: #fff;
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;/* pentru a tăia colțurile butonului */
+  box-sizing: border-box;/* include padding în dimensiuni */
+  height: 60px; 
+}
+
+.email-form input[type="email"] {/* câmpul de input */
+  flex: 1;/* ocupă tot spațiul disponibil */
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;/* Regular */
+  font-style: normal;
+  font-size: 24px;
+  line-height: 35px;
+  letter-spacing: 0.03em;
+  padding: 10px 20px;
+  border: none;
+  outline: none;/* elimină bordura albastră la focus */
+  color: #000;
+}
+
+.email-form input::placeholder {/* stil pentru textul placeholder */
+  color: rgb(100, 99, 100) ;/* culoare gri pentru text add your... */
+}
+
+.email-form button {/* buton de trimitere */
+  width: 120px; /* puțin mai lat decât 88px pentru text */
+  background-color: #000;
+  color: #fff;/* text alb */
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;/* Medium */
+  font-style: normal;
+  font-size: 33px;
+  line-height: 35px;
+  letter-spacing: 0.03em;
+  text-transform: capitalize;/* doar prima literă mare */
+  border: none;/* fără bordură */
+  cursor: pointer;/* cursor pointer la hover */
+  transition: background-color 0.3s;/* tranziție lină pentru efectul de hover */}
+
+.email-form button:hover {
+   opacity: 0.8; /* efect vizual la hover */
+}
+
+
+
+
+/* New Gallery Panel Section */
+.new-gallery-panel h1 {/* titlu mare */
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #000;
+}
+
+.columns2 {/* container pentru coloane */
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap; /* Așezarea pe mai multe rânduri, dacă nu încape */
+  max-width: 1200px;
+  margin: 0 auto;
+
+}
+
+.column2 {/* fiecare coloană */
+  flex: 1 1 48%;/* două coloane, fiecare ocupă aproximativ 48% */
+  max-width: 600px; /* Asigură-te că fiecare coloană are o lățime mai mică */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  margin-bottom: 20px; /* Margină jos pentru a nu împinge imaginea de jos */
+}
+.new-Poppins {/* titlu secțiune */
+font-family: Poppins;
+font-weight: 900;
+font-style: Black;
+font-size: 48px;
+line-height: 50px;
+letter-spacing: 6%;}
+
+
+.image-box {/* container pentru imagine */
+  position: relative;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.image-box img {/* imaginea în sine */
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.caption-row {/* rând pentru text și săgeată */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  width: 100%;/* lățimea completă a coloanei */
+  gap: 10px;
+}
+
+.caption {/* textul descriptiv */
+font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 32px;
+line-height: 50px;/* mai înalt */
+letter-spacing: -4%;/* mai strâns */
+  color: #111;
+  margin: 0;
+}
+
+.new-gallery-panel {/* container principal */
+  padding: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.image-box {/* container pentru imagine */
+  position: relative;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.image-box img {/* imaginea în sine */
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.caption-row {/* rând pentru text și săgeată */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  width: 100%;
+  gap: 10px;
+}
+
+.caption {/* text descriptiv */
+  font-size: 24px;
+  color: #111;
+  margin: 0;
+}
+
+
+
+
+/* Footer Section */
+.footer {/* container principal */
+  background-color: #000; /* fundal negru */
+  color: #888; /* culoare text secundar */
+  padding: 40px 20px;
+  font-family: sans-serif;
+}
+
+.footer-container {/* container pentru conținut */
+  max-width: 1200px;
+  margin: 0 auto;/* centrare orizontală */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;/* spațiere între coloane */
+  gap: 40px;/* spațiu între coloane */
+}
+
+.footer-column {/* fiecare coloană */
+  flex: 1 1 200px;
+  min-width: 200px;
+}
+
+.footer-logo {/* stil pentru logo-ul din footer */
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-text {/* text descriptiv */
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #888;
+  line-height: 1.6;
+  max-width: 250px;
+}
+
+.social-icons a {/* link-uri pentru iconițe sociale */
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.social-icons a i {/* stil pentru iconițe */
+  font-size: 18px;
+  color: #000;
+  background-color: #d4c94d;
+  padding: 10px;
+  border-radius: 6px;
+  margin-right: 10px;
+  display: inline-block;
+  transition: opacity 0.3s;
+}
+
+.social-icons a i:hover {/* efect la hover */
+  opacity: 0.7;
+}
+
+.footer-column h3 {/* titluri coloane */
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.footer-column ul {/* liste de link-uri */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {/* fiecare element din listă */
+  margin-bottom: 8px;
+}
+
+.footer-column ul li a {/* link-uri din listă */
+  text-decoration: none;/* fără subliniere */
+  color: #888;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {/* efect la hover */
+  color: #fff;
+}
+
+
+/*
+* {
+  outline: 1px solid red;
+}*/
+
